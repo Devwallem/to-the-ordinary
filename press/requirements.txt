@@ -1,0 +1,4 @@
+fonttools>=4.60
+reportlab>=4.4
+pymupdf>=1.25
+pypdf>=6.0

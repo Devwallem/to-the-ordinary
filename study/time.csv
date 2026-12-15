@@ -1,0 +1,10 @@
+activity,group,minutes_if_active,percent_active,official_overall_minutes
+paid,all,383,54.1,207
+paid,M,404,60.2,
+paid,F,355,47.7,
+unpaid,all,165,75.6,125
+unpaid,M,112,67.5,
+unpaid,F,209,83.9,
+discretionary,all,210,97.4,204
+discretionary,M,217,97.6,
+discretionary,F,202,97.1,

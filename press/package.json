@@ -1,0 +1,9 @@
+{
+  "name": "to-the-ordinary-press",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Offline page compositor for To Ordinary People",
+  "dependencies": {
+    "playwright": "1.62.1"
+  }
+}

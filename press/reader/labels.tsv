@@ -1,0 +1,21 @@
+key	zh	en	es	fr	pt	ja	ar	ru	hi	de	bn	id
+primary	正文语言	Reading language	Idioma principal	Langue principale	Idioma principal	本文の言語	لغة القراءة	Основной язык	मुख्य भाषा	Hauptsprache	মূল ভাষা	Bahasa utama
+compare	逐段对读	Parallel text	Texto paralelo	En regard	Texto paralelo	対訳	نص موازٍ	Параллельный текст	साथ पढ़ें	Paralleltext	পাশাপাশি পড়ুন	Teks paralel
+single	单语阅读	One language	Un idioma	Une seule langue	Um idioma	一言語のみ	لغة واحدة	Один язык	एक भाषा	Eine Sprache	একটি ভাষা	Satu bahasa
+swap	交换语言	Swap languages	Intercambiar idiomas	Inverser les langues	Inverter idiomas	言語を入れ替える	تبديل اللغتين	Поменять языки местами	भाषाएँ बदलें	Sprachen tauschen	ভাষা অদলবদল	Tukar bahasa
+smaller	缩小字号	Smaller text	Reducir letra	Réduire le texte	Diminuir a letra	文字を小さく	تصغير الخط	Уменьшить шрифт	अक्षर छोटे करें	Schrift verkleinern	অক্ষর ছোট করুন	Perkecil huruf
+larger	放大字号	Larger text	Aumentar letra	Agrandir le texte	Aumentar a letra	文字を大きく	تكبير الخط	Увеличить шрифт	अक्षर बड़े करें	Schrift vergrößern	অক্ষর বড় করুন	Perbesar huruf
+night	夜间阅读	Dark theme	Modo oscuro	Mode sombre	Modo escuro	ダークモード	الوضع الداكن	Тёмная тема	गहरी पृष्ठभूमि	Dunkles Design	গাঢ় পটভূমি	Mode gelap
+day	日间阅读	Light theme	Modo claro	Mode clair	Modo claro	ライトモード	الوضع الفاتح	Светлая тема	हल्की पृष्ठभूमि	Helles Design	হালকা পটভূমি	Mode terang
+close	关闭	Close	Cerrar	Fermer	Fechar	閉じる	إغلاق	Закрыть	बंद करें	Schließen	বন্ধ করুন	Tutup
+previous	上一篇	Previous	Anterior	Précédent	Anterior	前へ	السابق	Назад	पिछला	Zurück	আগের	Kembali
+next	下一篇	Next	Siguiente	Suivant	Próximo	次へ	التالي	Далее	अगला	Weiter	পরের	Berikutnya
+disclosure	中文原作。AI 译本尚待母语读者独立审校。	Chinese original. AI translations await independent review by native speakers.	Original en chino. Las traducciones de IA están pendientes de revisión independiente por hablantes nativos.	Original en chinois. Les traductions par IA restent à relire par des locuteurs natifs indépendants.	Original em chinês. As traduções por IA ainda aguardam revisão independente por falantes nativos.	原文は中国語です。AI 翻訳は各言語の母語話者による独立した校閲をまだ受けていません。	الأصل بالصينية. لا تزال ترجمات الذكاء الاصطناعي تنتظر مراجعة مستقلة من ناطقين أصليين.	Оригинал на китайском. Переводы ИИ ещё не прошли независимую проверку носителями языка.	मूल रचना चीनी में है। एआई अनुवादों की स्वतंत्र समीक्षा अभी मातृभाषा के पाठकों ने नहीं की है।	Original auf Chinesisch. Die KI-Übersetzungen warten noch auf unabhängige Prüfung durch Muttersprachler.	মূল লেখা চীনা ভাষায়। এআই অনুবাদগুলো এখনও সংশ্লিষ্ট ভাষার মাতৃভাষী পাঠকেরা স্বাধীনভাবে যাচাই করেননি।	Naskah asli berbahasa Mandarin. Terjemahan AI belum ditinjau secara independen oleh penutur asli.
+lesson	谁上这堂课？	Who gets the extra lesson?	¿A quién le das la clase adicional?	À qui donner le cours en plus ?	Quem recebe a aula extra?	追加の授業はどちらに？	من يأخذ الحصّة الإضافية؟	Кому отдать дополнительный урок?	अतिरिक्त पाठ किसे मिले?	Wer bekommt die zusätzliche Stunde?	বাড়তি ক্লাসটি কারা পাবে?	Siapa yang mendapat pelajaran tambahan?
+none	都不上	Neither	Ninguno	Personne	Nenhuma	どちらもなし	لا أحد	Никому	किसी को नहीं	Keine	কেউ নয়	Tidak ada
+groupA	甲班	Class A	Grupo A	Classe A	Turma A	甲組	الصف الأول	Класс А	पहली कक्षा	Klasse A	ক দল	Kelas A
+groupB	乙班	Class B	Grupo B	Classe B	Turma B	乙組	الصف الثاني	Класс Б	दूसरी कक्षा	Klasse B	খ দল	Kelas B
+learned	全校学会游泳的人数	Children who learn to swim, both classes	Aprenden a nadar en total	Élèves qui sauront nager en tout	Total de crianças que aprendem a nadar	泳げるようになる人数の合計	مجموع من سيتعلّمون السباحة	Всего научатся плавать	तैरना सीखने वाले कुल बच्चे	Insgesamt lernen so viele schwimmen	মোট যতজন সাঁতার শিখবে	Jumlah anak yang bisa berenang
+rounds	独立尝试次数	Independent trials	Intentos independientes	Essais indépendants	Tentativas independentes	独立した試行の回数	محاولات مستقلة	Независимые попытки	स्वतंत्र प्रयास	Unabhängige Versuche	স্বাধীন প্রচেষ্টার সংখ্যা	Percobaan independen
+win	至少中一次	At least one win	Al menos un acierto	Au moins un gain	Ao menos um acerto	一度以上当たる	الفوز مرة على الأقل	Хотя бы один выигрыш	कम से कम एक जीत	Mindestens ein Gewinn	অন্তত একবার জয়	Menang setidaknya sekali
+survive	始终没有出局	Still in the game	Seguir en juego	Rester en jeu	Continuar no jogo	一度も失格にならない	البقاء في اللعب	Остаться в игре	अभी भी खेल में	Im Spiel bleiben	খেলায় টিকে থাকা	Tetap dalam permainan
